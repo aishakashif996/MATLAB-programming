@@ -1,0 +1,532 @@
+#Absolute value
+
+n=input('enter a number: ');
+a=n*-1;
+if n>0
+    fprintf('The absolute value of a number is %f',n)
+else
+    fprintf('The absolute value of a number is %f',a)
+end
+
+#ALGORITHM
+
+  a=input('enter the value of a   ');
+b=input('enter the value of b   ');
+n=input('number of times to calc c  ');
+for i=1:n
+    c=a/b
+end
+
+#algorithm number of times
+
+n=input('no of times to calc b  ');
+for i=1:n
+    b=2*i    
+end
+
+#ANGLE BETWEEN VECTORS
+
+  A=input('vector A: ');
+B=input('vector B: ');
+mag_A=sqrt(sum(A.^2));
+mag_B=sqrt(sum(B.^2));
+cos_theta=dot(A,B)/(mag_A*mag_B);
+thetaR=acos(cos_theta);
+thetaD=thetaR*(180/pi);
+fprintf('Angle b/w the vectors= %f radians\n',thetaR)
+fprintf('or %f degrees\n',thetaD)
+
+#AREA OF PARALELLOGRAM
+
+%this program calculates the area of parallelogram%
+b=input('enter the base of parallelogram: ');
+h=input('enter the vertical height of parallelogram: ');
+A=b*h;
+fprintf('Area of the parallelogram      =%d\n',A)
+
+  
+#AREA OF CIRCLE
+
+%this program calculates the area of circle%
+r=input('enter the radius of circle= ');
+A=pi*r^2;
+fprintf('Area of the circle is=%f\n',A)
+
+#AREA OF ELLIPSE
+
+a=input('enter the vertex of ellipse in x-direction=');
+b=input('enter the vertx of ellipse in y-direction=');
+A=pi*a*b;
+fprintf('Area of the ellipse=%f',A)
+
+#AREA OF PARALELLOGRAM
+
+%this program calculates the area of parallelogram%
+b=input('enter the base of triangle=');
+h=input('enter the height of triangle=');
+A=b*h;
+fprintf('Area of the triangle=%d',A)
+
+#AREA OF RECTANGLE
+
+w=input('enter the width of rectangle=');
+h=input('enter the height of retangle=');
+A=w*h;
+fprintf('Area of the rectangle=%d',A)
+
+#AREA OF SECTOR
+
+r=input('enter the radius of sector=');
+o=input('enter the angle of sectorin radians=');
+A=1/2*r^2*o;
+fprintf('Area of the sector is=%d',A)
+
+#AREA OF SQUARE
+
+l=input('enter the length of square  ');
+w=input('enter the width of square  ');
+A=l*w
+fprintf('area of square is %f ',A)
+
+
+#AREA OF TRAPEZIUM
+
+a=input('enter the base1 of trapezium=');
+b=input('enter the base2 of trapezium=');
+h=input('enter the height of trapezium=');
+A=1/2*(a+b)*h;
+fprintf('Area of the trapezium=%d',A)
+
+#AREA OF TRIANGLE
+
+b=input('enter the base of triangle=');
+h=input('enter the height of triangle=');
+A=1/2*(b*h);
+fprintf('Area of the triangle=%d',A)
+
+#MURGE AREAS
+
+%this program calculates the area of
+%triangle,rectangle,square,parallelogram%
+
+a=input('enter length of side: ');
+
+b=input('enter the base: ');
+
+h=input('enter the height: ');
+
+w=input('enter the width: ');
+
+disp('Area of triangle')
+
+area=1/2*b*h
+
+disp('Area of rectangle')
+
+area=w*h
+
+disp('Area of square')
+
+area=a^2
+
+disp('Area of parallelogram')
+
+area=b*h
+
+#BINARY CONVERSION
+
+a=input('enter the number you want to convert into binary=');
+i=1;
+while (a>1)
+    b(i)=rem(a,2);
+    a=floor(a/2);
+    i=i+1;
+end
+r=[b a];
+display('the equilant binary conversion is=')
+j=i:-1:1;
+bin=r(j)
+
+#BISECTION
+
+func=input('enter the function=','s')
+f=inline(func);
+while(1)
+    a=input('first end point=')
+    b=input('second end point=')
+    if f(a)*f(b)<0
+        break
+    end
+end
+n=input('enter the no of iteration')
+for i=1:n
+    c=(a+b)/2;
+    if(f(a)*f(b)>0)
+        a=c
+    else
+        b=c;
+    end
+end
+fprintf('the required root  is ''%f',c)
+
+
+#BP
+
+func=input('enter the function=','s');
+f=inline(func);
+while(1)
+    a=input('enter the value of a=');
+    b=input('enter the valur of b=');
+    if f(a)*f(b)<0
+        break
+    end
+end
+n=input('enter the number of iterations=');
+for i=1:n;
+    c=(a+b)/2
+    if (f(a)*f(c)>0)
+        a=c;
+    else
+        b=c;
+    end
+end
+
+#CALCULATOR 
+
+option='y'
+while(option=='y')
+    a=input('first number=')
+    b=input('second number=')
+    fprintf('\n plus:p \n minus:m \n multiplication:m \n divide:d \n')
+    op=input('enter the designed operation=','s')
+switch (op)
+    case {'p','P'}
+        a+b
+    case {'n','N'}
+        a-b
+    case {'m','M'}
+        a*b
+    case {'d','D'}
+        if b~=0
+        a/b
+        else
+            display ('b cannot be calculated')
+        end
+
+end
+option=input('Do you calculate again? Y/N','s')
+if (option=='N'||option=='n')
+    break
+end
+if (option=='Y'||option=='y')
+end
+end
+
+#CALCULATE i
+
+n=input('number of times to calculate i=');
+for i=1:n;
+    b=2*i;
+end
+fprintf('the value of b is %d\n',b)
+
+#CC
+
+  a=input('enter the value of a=');
+b=input('enter the value of b=');
+n=input('number of times to calculate c=');
+for i=1:n;
+    c=a/b;
+end
+fprintf('enter the value of c=%d\n',c)
+
+    #CHOCOLATE BILL
+%this program calculates the cost of chocolates%
+chocolates=input('Enter the number of chocolates: ');
+price=input('Enter the price of chocolate: ');
+for k=1:length(chocolates)
+if chocolates<0
+disp('Must be a positive number')
+else
+Bill=chocolates*price;
+fprintf('The amount is %0.0f Rs\n',Bill)
+end
+end
+
+#COC
+
+a=input('enter the value of a=');
+b=input('enter the value of b=');
+c=a/b
+while(x>=0.1)
+      end
+
+#COMBINATION AND PERMUTATION
+
+n=input('enter n: ');
+r=input('enter r: ');
+if n<r
+disp('n should be greater than r')
+else
+C=factorial(n)/(factorial(r)*factorial(n-r));
+P=factorial(n)/(factorial(n-r));
+end
+fprintf
+
+
+#COMBINATION PERMUTATION
+
+% combination & permutation%
+
+n=input('enter the value of n :  ');
+r=input('enter the value of r :  ');
+
+if (r>=0) & (n>=r) & (n>=0)
+    
+    Combination=(factorial(n)/(factorial(r)*factorial(n-r)))
+    
+    Permutation=factorial(n)/(factorial(n-r))
+else
+    
+    'invalid value'
+    
+end
+
+#COULOMBS LAW
+
+  %this program calculates the force b/w two charges%
+
+Q1=input('enter the value of first charge: ');
+
+disp(' ')
+
+Q2=input('enter the value of second charge: ');
+
+disp(' ')
+
+r=input('enter the value of radius: ');
+
+disp(' ')
+
+k=1.38*exp(-23);
+
+disp('Coulombs law')
+
+disp(' ')
+
+F=(k*Q1*Q2)/r^2
+
+
+#DECIMAL TO BINARY
+
+  a=input ('enter the number which you want to convert decimal to binary');
+%i=1;
+while (a>1);
+    b(i)=rem (a,2);
+    a=floor (a,2);
+    %i= i+1;
+end
+r=[b a];
+display ('the equivalent binary number ');
+j= i:-1:1;
+bin=r(j)
+
+#DEGREES TO RADIAN
+
+  %this program coverts the value in degree to radians%
+deg=input('any degree or a range of degrees: ');
+rad=deg*(pi/180);
+t=[deg;rad];
+disp('Converting Degrees to Radians')
+disp('    Degrees    Radians')
+fprintf('%8.0f %12.3f\n',t)
+
+
+#DIVIDE USING WHILE
+
+i=input('enter the value to be divided: ');
+j=input('enter the conditional value: ');
+while i>j
+    i=i/2
+end
+
+#EVEN OR ODD
+
+a=input('enter the number you want to check=');
+if rem(a,2)==0
+    disp('number is even')
+else
+    disp('number is odd')
+end
+
+
+#n=input('enter n');
+a=mod(n,10000);
+b=mod(n,1000);
+c=mod(n,100);
+d=mod(n,10);
+e=mod(n,1);
+v=(n-a)/10000;
+w=(a-b)/1000;
+x=(b-c)/100;
+y=(c-d)/10;
+z=(d-e)/1;
+R=z*10000+y*1000+x*100+w*10+v*1;
+fprintf('The reversed number is given by R=%f',R)
+if R==n
+    'Original and reversed numbers are equal'
+else
+    'Original and reversed numbers are not equal'
+end
+
+
+#ESTIMATOR
+
+%this program calculate the estimator of population proportion and its
+%variance%
+
+y=input('enter sample values y in square brackets: ');
+
+n=input('enter no of sampled values: ');
+
+N=input('enter total no of population: ');
+
+p=mean(y);
+
+q=1-p;
+
+V=(p*q)/(n-1)*((N-1)/N);
+
+fprintf('Estimator of population proportion p=%d\n',p)
+
+disp(' ')
+
+fprintf('Estimated variance of p=%d\n',V)
+
+#EVEN NUMBER
+
+i=input('enter 1st number: ');
+j=input('enter last number: ');
+for n=j/2
+    x=2*(i:n)
+end
+
+
+#EVEN OR ODD
+
+x=input('enter a number: ');
+if rem(x,2)==0
+    disp('number is even')
+else
+    disp('number is odd')
+end
+
+
+#AVERAGE POINTS
+
+% This script file calculates the average points scored in six games.
+% The assignment of the values of the points is a part of the script file.
+game1=85;
+game2=87;
+game3=59;
+game4=77;
+game5=69;
+game6=49;
+ave_points=(game1+game2+game3+game4+game5+game6)/6
+
+  #AVERAGE SUBJECTS
+
+  % This script file calculates the average of marks scored in five subjects.
+% The marks from each subject are assigned to the variables by
+% using the input command.
+marks1=input('Enter the marks scored in the 1st subject: ');
+marks2=input('Enter the marks scored in the 2nd subject: ');
+marks3=input('Enter the marks scored in the 3rd subject: ');
+marks4=input('Enter the marks scored in the 4th subject: ');
+marks5=input('Enter the marks scored in the 5th subject: ');
+ave_marks=(marks1+marks2+marks3+marks4+marks5)/5
+
+
+  #AVERAGE SAMPLE
+
+
+  % This script file calculates the average of mean of 5 samples.
+% The mean from each sample are assigned to the variables by
+% using the input command.
+sample1=input('Enter the mean of 1st sample: ');
+sample2=input('Enter the mean of 2nd sample: ');
+sample3=input('Enter the mean of 3rd sample: ');
+sample4=input('Enter the mean of 4th sample: ');
+sample5=input('Enter the mean of 5th sample: ');
+ave_mean=(sample1+sample2+sample3+sample4+sample5)/5
+
+
+  #AVERAGE POINTS
+
+% This script file calculates the average points scored in four games.
+% The points from each game are assigned to the variables by
+% using the input command.
+% The disp command is used to display the output only.
+game1=input('Enter the points scored in the first game: ');
+game2=input('Enter the points scored in the second game: ');
+game3=input('Enter the points scored in the third game: ');
+game4=input('Enter the points scored in the fourth game: ');
+ave_points=(game1+game2+game3+game4)/4;
+disp(' ')
+disp('The average of points scored in a game is:')
+disp(' ')
+disp(ave_points)
+
+
+#FACTORIAL
+
+a=input('enter the number=');
+fact=1;
+for i=1:a
+    fact=fact*i
+end
+fact
+
+
+#FACTORIAL
+
+n=input('enter a number: ');
+k=1;
+for i=1:n
+    k=i*k;
+end
+    fprintf('Factorial of n is:%d\n',k)
+
+#FABONACCI
+
+n=input('enter the no of terms=');
+x=input('enter the 1st term of fibonacci series=');
+y=input('enter the 2nd term of fibonacci series=');
+fprintf('%d   %d \t',x,y);
+for i=1:n-2
+    z=x+y; 
+     fprintf('%d\t',z);
+    x=y;
+    y=z;
+end
+
+
+#FPRINT
+
+y=input('enter the function=','s');
+%yd=diff(y)
+%ydd=diff(yd)
+a=input('enter the left end point=');
+b=input('enter the right end point=');
+x=[a:b];
+func=inline(y)
+fplot(y,x,'*g')
+
+#FPRINTF
+
+a=input('a=');
+b=input('b=');
+c=input('c=');
+fprintf('a=%d\nb=%d\nc=%d\n',a,b,c)
+
+  
